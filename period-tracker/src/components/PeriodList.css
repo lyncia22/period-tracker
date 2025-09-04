@@ -1,0 +1,48 @@
+.period-list {
+  margin-top: 1rem;
+}
+
+.period-list h3 {
+  color: #d6336c;
+  margin-bottom: 0.5rem;
+  font-size: 16px;
+}
+
+.period-list p {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+}
+
+.period-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.period-list li {
+  background: #fff0f3;
+  margin: 0.5rem 0;
+  padding: 0.6rem;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.period-date {
+  font-weight: bold;
+  color: #d6336c;
+}
+
+.next-period {
+  font-size: 13px;
+  color: #555;
+}
+
+.period-index {
+  font-size: 12px;
+  color: #999;
+}
